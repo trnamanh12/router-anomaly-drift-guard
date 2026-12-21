@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+data/*.parquet
+data/*.db
+data/*.sqlite
+artifacts/*.png
+artifacts/*.json
+artifacts/*.csv
+.env
